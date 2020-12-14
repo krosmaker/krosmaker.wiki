@@ -66,6 +66,50 @@ In particular, testing on Windows and MacOS would be very helpful - if you notic
 any problems with the tool, functional or visual, don't hesitate to submit a new
 bug report.
 
+## Graphics
+
+### Cards
+
+The assets used in the **Krosmaker** app were extracted from the official PDF files
+with Spanish translations. Unfortunately, the quality of the images is not perfect -
+the images look like they have been compressed and the size of the cards is fixed
+at 521 × 373 pixels.
+
+We have permission to use Ankama assets, so if you have access to images of better
+quality that you'd like to share or if you'd like to recreate the images, please
+contact us via [GitHub issues](https://github.com/krosmaker/krosmaker/issues) or
+[the discussions](https://github.com/krosmaker/krosmaker/discussions).
+
+### Figurines and artworks
+
+We're always looking to improve the **Krosmaster: Arena** profile conversions
+that we publish. If you have access to artworks or figurines images that could
+improve certain cards, don't hesitate to
+[leave a comment in the related discussion](https://github.com/krosmaker/krosmaker/discussions?discussions_q=category%3A%22Show+and+tell%22).
+
+In particular, the majority of **Krosmaster: Arena** artworks are already cropped
+to fit the vertical image format, while **Krosmaster: Blast** artworks are
+horizontal. This is why a lot of the artworks in the converted cards look like
+they've been zoomed in.
+
+If you have access to non-cropped artwork images or if you're interested in
+extending the original artworks horizontally to fit the **Krosmaster: Blast**
+format, please let us know.
+
+#### Minion artworks
+
+Minions use simplified artworks that are basically traced outlines of the original
+minion images. The process of creating new minion artworks in Gimp is described
+[here](https://github.com/krosmaker/krosmaker/blob/master/assets.md#minions).
+You can help by creating artworks for minions that have not been converted yet
+or by improving the existing artworks.
+
+### User interface
+
+If you'd like to redesign or improve the user interface for the application,
+[join the discussions](https://github.com/krosmaker/krosmaker/discussions)
+and let us know.
+
 ## Playtesting
 
 **Krosmaker** is not just a tool to create cards - it's an ongoing project to
