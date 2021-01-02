@@ -3,8 +3,8 @@ Let's start by opening [the **Krosmaker** website](https://krosmaker.github.io/)
 
 ![Krosmaker preview](images/en/tutorial/preview.png)
 
-If you click on the card where the Krosmaster name is supposed to be or on the
-basic statistics like AP, you'll see that you can immediately edit the card.
+If you click on the card where the Krosmaster name is supposed to be or on one of
+the basic statistics symbols, you'll see that you can immediately edit the card.
 However, the majority of customization features are available through the side panel.
 
 Now try clicking on the top icon on the left sidebar.
@@ -25,6 +25,8 @@ action points respectively. Displayed under the fighter's name on the card.
   Krosmasters are white.
   - *Minion*: this fighter is a minion that can be summoned to aid the team. Minions
   have slightly different, smaller cards.
+- **Version**: an optional version of the card. Displayed as a subtle watermark
+at the back of the card. Can be used to track changes of the profile.
 - **Comment**: an optional comment about the fighter. The comment is not displayed
 anywhere on the card.
 
@@ -139,7 +141,8 @@ always active or active under specified conditions. Each power consists of:
 
 - **Name**: the name of the power displayed at the top of the power section.
 - **Description**: description of the power displayed under its name that
-specifies the effects of the power. Similarly to spell descriptions, some special keywords within the texts - including *AP, MP, HP, Injury, Injuries, Air, Earth,*
+specifies the effects of the power. Similarly to spell descriptions, some special
+keywords within the texts - including *AP, MP, HP, Injury, Injuries, Air, Earth,*
 *Fire* and *Water* - will be displayed as their corresponding icons. Text fragments
 surrounded by `*` symbols will be bolded.
 
