@@ -185,6 +185,9 @@ on other browsers or devices. If you want to save or share an editable file
 with your card, this is the way to do it.
 - **Import** button allows you to upload a `JSON` file to load a card. This will
 override your current card, so be careful and remember to save any changes.
+- **Reset** button will clear all of the tabs and let you create a new card.
+If you have any unsaved changes, the application will ask you if you want to
+save them first.
 
 [Here](cards/en/jayjay-ronimo.json) you can find an example `JSON` file
 with Jayjay Ronimo card configuration. As you can see, it's a pretty big file -
